@@ -79,3 +79,5 @@ Use spotless for code format.
 # Help
 
 Please fork and PR to improve the project.
+
+<!-- Verified repo access and tooling - 2025-10-15 -->
