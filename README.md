@@ -44,7 +44,25 @@ It uses a ~~H2 in-memory database~~ sqlite database (for easy local test without
 
 # Getting started
 
-You'll need Java 17 installed.
+## Requirements
+
+**Java 17** is required to build and run this application.
+
+This project uses:
+- **Java 17** (LTS) - Upgraded from Java 11 for modern runtime features
+- **Spring Boot 2.6.3** - Maintained for compatibility (no Spring Boot upgrade)
+- **Gradle** (included via wrapper)
+
+### Java 17 Upgrade Notes
+
+This application has been upgraded to Java 17 while maintaining Spring Boot 2.6.3 compatibility. This is a conservative runtime upgrade:
+
+- ✅ **What changed**: Java source/target compatibility set to 17
+- ✅ **What stayed the same**: Spring Boot 2.6.3, all dependencies, `javax.*` packages, Joda-Time usage
+- ✅ **Compatibility**: Spring Boot 2.6.3 officially supports Java 17, ensuring full backward compatibility
+- ✅ **Risk level**: Low - configuration-only change with no code modifications required
+
+### Running the Application
 
     ./gradlew bootRun
 
